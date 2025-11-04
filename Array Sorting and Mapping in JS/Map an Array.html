@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Map in Array</title>
+    </head>
+    <body>
+        <p id="result"></p>
+        <script>
+            var number=[10,20,30,40];
+            function myfunction(num){
+                return num * 10;
+            }
+            var newarray = number.map(myfunction);
+            document.getElementById("result").innerHTML = newarray;
+        </script>
+    </body>
+</html>
